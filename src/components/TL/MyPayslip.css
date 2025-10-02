@@ -1,0 +1,40 @@
+.my-payslip {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.my-payslip h2 {
+  text-align: center;
+  color: #333;
+}
+
+.payslip-details p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.payslip-details strong {
+  display: inline-block;
+  width: 150px;
+}
+
+.download-btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.download-btn:hover {
+  background-color: #0056b3;
+}

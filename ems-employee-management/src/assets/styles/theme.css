@@ -1,0 +1,95 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  /* Font */
+  --font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Shared */
+  --border-radius: 12px;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Light Theme (Default) */
+  --theme-bg: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  --header-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --sidebar-bg: linear-gradient(180deg, #2c3e50 0%, #34495e 100%);
+  --button-primary-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --button-secondary-bg: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --text-light: #ffffff;
+  --text-dark: #333;
+  --text-muted: #666;
+  --text-sidebar: rgba(255, 255, 255, 0.8);
+  --component-bg: #ffffff;
+  --component-alt-bg: #f9f9f9;
+  --border-color: #e1e5e9;
+  --input-bg: #ffffff;
+  --input-border: #e1e5e9;
+  --input-focus-border: #667eea;
+  --success-color: #28a745;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --info-color: #007bff;
+  --pending-color: #6c757d;
+  --disabled-bg: #ccc;
+  --disabled-text: #666;
+}
+
+.dark-theme {
+  --theme-bg: linear-gradient(135deg, #232526 0%, #414345 100%);
+  --header-bg: linear-gradient(135deg, #3a3d40 0%, #18191a 100%);
+  --sidebar-bg: linear-gradient(180deg, #1a1a1a 0%, #212121 100%);
+  --button-primary-bg: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  --button-secondary-bg: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);
+  --text-light: #f1f1f1;
+  --text-dark: #e0e0e0;
+  --text-muted: #a0a0a0;
+  --text-sidebar: rgba(255, 255, 255, 0.7);
+  --component-bg: #2c2f33;
+  --component-alt-bg: #232529;
+  --border-color: #424242;
+  --input-bg: #3a3d40;
+  --input-border: #545454;
+  --input-focus-border: #764ba2;
+  --pending-color: #adb5bd;
+}
+
+/* General Component Styling using variables */
+.component-container {
+  padding: 20px;
+  background-color: var(--component-alt-bg);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  color: var(--text-dark);
+}
+
+.card {
+  padding: 20px;
+  background-color: var(--component-bg);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.card h3, .card h4, .card h5 {
+  color: var(--text-dark);
+}
+
+/* General button styles */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+  color: var(--text-light);
+}
+.btn-primary { background: var(--info-color); }
+.btn-danger { background: var(--danger-color); }
+.btn-success { background: var(--success-color); }
+.btn-warning { background: var(--warning-color); }
+.btn:disabled {
+    background-color: var(--disabled-bg);
+    color: var(--disabled-text);
+    cursor: not-allowed;
+}
